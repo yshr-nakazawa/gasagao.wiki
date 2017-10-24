@@ -3,17 +3,17 @@
 ## 環境構築手順
 
 - GitHubからクローン  
-　git clone git\@github.com\:DiveintoCode-corp/event_app.git
+git clone git&#8203;@github.com:DiveintoCode-corp/event_app.git
 - gemをインストール  
-　bundle install
+bundle install
 - データベース作成  
-　rake db:create
+rake db:create
 - テーブル作成  
-　rake db:migrate 
+rake db:migrate 
 
 ## ローカルでの動作確認
 
 - railsサーバ起動  
-　bin/rails s -b 0.0.0.0
+bin/rails s -b 0.0.0.0
 - ブラウザで下記にアクセス  
-　http\://localhost:3000/
+http&#58;//localhost:3000/
