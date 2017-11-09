@@ -43,6 +43,10 @@ network.publish_host:
 -Xms2g -> -Xms1g  
 -Xmx2g -> -Xmx1g  
 
+### プラグインのインストール
+$ elasticsearch-plugin install analysis-icu  
+$ elasticsearch-plugin install analysis-kuromoji  
+
 ### eventモデルのelasticsearchインデックス作成
 $ rake elasticsearch:create_index_event
 
